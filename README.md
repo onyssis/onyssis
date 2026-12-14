@@ -1,14 +1,18 @@
-[![onyssis builds developer tools for Luau. Luau Code Analyzer checks scripts offline without running them.](banner.png)](https://github.com/onyssis/luau-code-analyzer)
+[![onyssis • Featured Codex skill • Luau Refactor](refactor.png)](https://github.com/onyssis/luau-refactor)
 
-## Luau Code Analyzer
+## [Luau Refactor](https://github.com/onyssis/luau-refactor) · Codex skill
 
-Try a snippet in your browser, compare files in the terminal, or ask a coding agent to review a rewrite. All three use the same Luau checker.
+**[Download the skill](https://github.com/onyssis/luau-refactor/releases/latest/download/luau-refactor.zip)** · [Installation](https://github.com/onyssis/luau-refactor#install) · [Read SKILL.md](https://github.com/onyssis/luau-refactor/blob/main/SKILL.md)
 
-| Tool | Try it |
-| --- | --- |
-| [Offline editor](https://github.com/onyssis/luau-code-analyzer/releases/latest/download/Luau-Code-Analyzer.html) | Open the HTML file and click a diagnostic to jump to the line. |
-| [Command line](https://github.com/onyssis/luau-code-analyzer#terminal) | Scan a folder and compare JSON reports after a change. |
-| [Luau Refactor](https://github.com/onyssis/luau-code-analyzer#agent-skill) | Ask a coding agent to fix a script and verify the result. |
+Give your agent a Luau script. It checks the original, makes targeted edits and compares the results without opening a browser.
 
-[Source code](https://github.com/onyssis/luau-code-analyzer) · [Releases](https://github.com/onyssis/luau-code-analyzer/releases) · [Roadmap](https://github.com/onyssis/luau-code-analyzer/blob/main/ROADMAP.md) · [Report a bug](https://github.com/onyssis/luau-code-analyzer/issues/new)
+~~~text
+$luau-refactor src/Inventory.luau
+Fix type errors, preserve the API and show what changed.
+~~~
 
+## [Luau Code Analyzer](https://github.com/onyssis/luau-code-analyzer)
+
+Prefer to edit by hand? Open the same checker in a browser, click a diagnostic to jump to its line and export a JSON report.
+
+[Download the offline editor](https://github.com/onyssis/luau-code-analyzer/releases/latest/download/Luau-Code-Analyzer.html) · [Terminal guide](https://github.com/onyssis/luau-code-analyzer#terminal) · [Roadmap](https://github.com/onyssis/luau-code-analyzer/blob/main/ROADMAP.md)
